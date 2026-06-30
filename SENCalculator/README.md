@@ -1,6 +1,6 @@
 # Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`]( https://expo.dev/accounts/adrelverse/projects/SENCalculator/builds/d467e548-26f6-457c-96cb-ddf62523a952).
 
 ## Get started
 
